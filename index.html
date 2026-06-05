@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>3D IPTV Globe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ui">
+  <h1>IPTV Globe</h1>
+
+  <div id="info">Klikni na državu</div>
+
+  <ul id="channels"></ul>
+
+  <video
+    id="player"
+    controls
+    style="width: 320px; margin-top: 15px; background: black;">
+  </video>
+</div>
+
+<div id="globe"></div>
+
+<!-- LIBRARIES -->
+<script src="https://unpkg.com/three@0.152.2/build/three.min.js"></script>
+<script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
+
+<!-- Potrebno za .m3u8 IPTV streamove u Chrome/Firefox/Edge browserima -->
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
