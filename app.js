@@ -4,11 +4,6 @@ const player = document.getElementById("player");
 
 let hls = null;
 
-// Flask backend adresa.
-// Ako sve pokreće Flask, ostavi prazno "".
-// Tada će fetch ići na /api/channels.
-// Ako frontend pokrećeš preko Live Server-a, a Flask je na 5000,
-// promijeni u: "http://127.0.0.1:5000"
 const API_BASE_URL = "";
 
 // Kreiranje globusa
